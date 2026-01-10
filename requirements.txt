@@ -1,0 +1,9 @@
+bs4
+jupyter
+numpy
+psycopg2-binary
+pandas
+requests
+python-dotenv
+tqdm
+beautifulsoup4

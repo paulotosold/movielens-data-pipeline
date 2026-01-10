@@ -1,0 +1,24 @@
+# IDEs and editors
+.idea/
+
+# Virtual environments
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+
+# Python cache and compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment variables
+.env
+
+# # MovieLens full dataset
+movielens_raw/ml-latest/*
+!movielens_raw/ml-latest/how_to_add_data.txt

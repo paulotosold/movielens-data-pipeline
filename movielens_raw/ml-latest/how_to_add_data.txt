@@ -1,0 +1,10 @@
+This directory is intended to hold the raw CSV files from the MovieLens Latest dataset.
+
+Download the dataset from:
+https://grouplens.org/datasets/movielens/latest/
+
+After extracting the archive, place the following files into this directory:
+
+- movies.csv
+- ratings.csv
+- links.csv
